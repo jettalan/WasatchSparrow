@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Wasatch Sparrow Mahjong">
+  <defs>
+    <radialGradient id="badgeGrad" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#2C4866"/>
+      <stop offset="100%" stop-color="#0F2540"/>
+    </radialGradient>
+    <linearGradient id="mtnGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DEC394"/>
+      <stop offset="100%" stop-color="#A18653"/>
+    </linearGradient>
+    <linearGradient id="mtnGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C5A572"/>
+      <stop offset="100%" stop-color="#8B7045"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer ring -->
+  <circle cx="200" cy="200" r="195" fill="#F5EDDE"/>
+  <circle cx="200" cy="200" r="190" fill="url(#badgeGrad)"/>
+
+  <!-- Inner gold ring -->
+  <circle cx="200" cy="200" r="178" fill="none" stroke="#C5A572" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="200" cy="200" r="170" fill="none" stroke="#C5A572" stroke-width="0.75" opacity="0.4"/>
+
+  <!-- Top text "WASATCH SPARROW" curved -->
+  <path id="topArc" d="M 60,200 A 140,140 0 0 1 340,200" fill="none"/>
+  <text font-family="Georgia, serif" font-size="20" font-weight="500" letter-spacing="6" fill="#DEC394">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">WASATCH · SPARROW</textPath>
+  </text>
+
+  <!-- Bottom text "MAHJONG" curved (upside reading) -->
+  <path id="botArc" d="M 75,210 A 130,130 0 0 0 325,210" fill="none"/>
+  <text font-family="Georgia, serif" font-size="17" font-weight="500" letter-spacing="8" fill="#DEC394">
+    <textPath href="#botArc" startOffset="50%" text-anchor="middle">M A H J O N G</textPath>
+  </text>
+
+  <!-- Wasatch mountains silhouette -->
+  <g transform="translate(95, 190)">
+    <!-- Back mountains -->
+    <path d="M 0,80 L 35,30 L 65,55 L 95,15 L 130,45 L 165,20 L 210,80 Z"
+          fill="url(#mtnGrad2)" opacity="0.55"/>
+    <!-- Front mountains -->
+    <path d="M 0,90 L 30,55 L 55,75 L 85,40 L 110,70 L 140,45 L 170,80 L 210,90 Z"
+          fill="url(#mtnGrad)"/>
+    <!-- Snow caps -->
+    <path d="M 30,55 L 35,50 L 40,55 L 35,57 Z" fill="#F5EDDE" opacity="0.7"/>
+    <path d="M 85,40 L 90,35 L 95,40 L 90,42 Z" fill="#F5EDDE" opacity="0.7"/>
+    <path d="M 140,45 L 145,40 L 150,45 L 145,47 Z" fill="#F5EDDE" opacity="0.7"/>
+  </g>
+
+  <!-- Sparrow silhouette (flying above mountains) -->
+  <g transform="translate(200, 145)">
+    <!-- Body -->
+    <ellipse cx="0" cy="0" rx="22" ry="13" fill="#F5EDDE"/>
+    <!-- Head -->
+    <circle cx="-18" cy="-4" r="9" fill="#F5EDDE"/>
+    <!-- Beak -->
+    <path d="M -27,-4 L -34,-2 L -27,-1 Z" fill="#C5A572"/>
+    <!-- Eye -->
+    <circle cx="-20" cy="-5" r="1.2" fill="#0F2540"/>
+    <!-- Wing top -->
+    <path d="M -8,-8 Q 0,-22 18,-15 Q 12,-5 0,-3 Z" fill="#DEC394"/>
+    <!-- Wing bottom (folded) -->
+    <path d="M -2,5 Q 12,8 22,2 L 18,8 Q 8,12 -2,9 Z" fill="#C5A572"/>
+    <!-- Tail feathers -->
+    <path d="M 18,0 L 28,-3 L 30,2 L 26,5 L 18,3 Z" fill="#DEC394"/>
+  </g>
+
+  <!-- Mahjong tile at bottom center -->
+  <g transform="translate(200, 280)">
+    <!-- Tile body -->
+    <rect x="-22" y="-18" width="44" height="38" rx="4" fill="#F5EDDE" stroke="#C5A572" stroke-width="1.5"/>
+    <!-- Tile inset -->
+    <rect x="-18" y="-14" width="36" height="30" rx="2" fill="#FAF6EC"/>
+    <!-- Tile character (stylized "東" — east wind) -->
+    <g stroke="#0F2540" stroke-width="1.8" stroke-linecap="round" fill="none">
+      <line x1="-9" y1="-7" x2="9" y2="-7"/>
+      <line x1="-9" y1="0" x2="9" y2="0"/>
+      <line x1="-9" y1="7" x2="9" y2="7"/>
+      <line x1="0" y1="-10" x2="0" y2="10"/>
+      <line x1="-7" y1="-10" x2="-7" y2="-4"/>
+      <line x1="7" y1="-10" x2="7" y2="-4"/>
+    </g>
+  </g>
+
+  <!-- Decorative star ornaments -->
+  <g fill="#C5A572" opacity="0.7">
+    <path d="M 60,200 L 63,195 L 66,200 L 63,205 Z"/>
+    <path d="M 340,200 L 337,195 L 334,200 L 337,205 Z"/>
+  </g>
+</svg>
